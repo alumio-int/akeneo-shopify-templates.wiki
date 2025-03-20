@@ -8,4 +8,4 @@ The step to do this is by
 2. [Sending collection into Shopify](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Sending-categories-to-Spryker) by running the Route **"Synchronize Categories - From Akeneo into Shopify Collections"** and the Outgoing **"Shopify - Send - Collection"**.
 
 You can make this at once using scheduler in [Automatic categories synchronization setup
-](https://github.com/alumio-int/spryker-templates/wiki/Automatic-categories-synchronization-setup).
+](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Automatic-categories-synchronization-setup).

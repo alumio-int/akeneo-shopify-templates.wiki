@@ -7,6 +7,8 @@
 * [Introduction](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Categories-Synchronization-from-Akeneo-to-Shopify-Collections)
 * [Fetching categories from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-categories-from-Akeneo)
 * [Sending collection into Shopify](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Sending-categories-to-Spryker)
+* [Automatic categories synchronization setup
+](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Automatic-categories-synchronization-setup)
 
 ### Fetching Product Data from Akeneo to Alumio
 

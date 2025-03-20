@@ -2,6 +2,10 @@
 
 * [General Information](https://github.com/alumio-int/akeneo-shopify-templates/wiki)
 
+### Synchronization of Categories
+
+* [Introduction](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Categories-Synchronization-from-Akeneo-to-Shopify-Collections)
+
 ### Fetching Product Data from Akeneo to Alumio
 
 * [Introduction](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-Product-Data-from-Akeneo-to-Alumio)

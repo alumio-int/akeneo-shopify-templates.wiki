@@ -1,8 +1,8 @@
 # Description
-This section describes how to set up credentials in the Akeneo-Spryker Template.
+This section describes how to set up credentials in the Akeneo-Shopify Template.
 
 # Guide
-Before running the integration, you must configure credentials for Akeneo and Spryker in Alumio.
+Before running the integration, you must configure credentials for Akeneo and Shopify in Alumio.
 
 **Step 1: Retrieve API Credentials from Akeneo**
 
@@ -20,7 +20,7 @@ Before running the integration, you must configure credentials for Akeneo and Sp
 
 ![image](https://github.com/user-attachments/assets/3c2e8b68-76ba-41e5-a524-5a8dd58e411a)
 
-**Step 2: Retrieve API Credentials from Spryker**
+**Step 2: Retrieve API Credentials from Shopify**
 
 For Shopify, you’ll only need to use 
 

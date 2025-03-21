@@ -17,4 +17,4 @@
 * [Fetching parent Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-parent-Product-Model-from-Akeneo)
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Product from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-Simple-Product-from-Akeneo)
-* [Automatic fetching product data from Akeneo to Alumio](https://github.com/alumio-int/spryker-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)
+* [Automatic fetching product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)

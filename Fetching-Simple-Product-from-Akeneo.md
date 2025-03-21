@@ -17,11 +17,11 @@ This Incoming will duplicate the product data into Alumio base product model and
 
 <img width="445" alt="Screenshot 2025-02-07 at 15 41 53" src="https://github.com/user-attachments/assets/656649b8-bd55-4fd5-9959-073882eec9a6" />
 
-### Akeneo - Prepare Convert - Localizations filter for Shopify
+### Akeneo - Prepare Convert - Localizations filter
   * We use this transformer to only allow any localization with channel code in **"eCommerce"**, if it has channel code.
   * If you need other channel code please add the value in the Node Filter.
 
-<img width="1067" alt="Screenshot 2025-02-07 at 15 10 00" src="https://github.com/user-attachments/assets/4017071c-370c-40c5-bb50-b2e12d64f044" />
+![image](https://github.com/user-attachments/assets/e3a6fa06-20ef-41d2-aa3a-9a0b2c01d9cf)
 
 ### Akeneo - Prepare convert - Product and product model - Categories to Alumio Base
 

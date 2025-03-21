@@ -2,7 +2,7 @@
 
 * [General Information](https://github.com/alumio-int/akeneo-shopify-templates/wiki)
 * [Credentials setup](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Credentials-Setup)
-
+* [Customization](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Customization)
 
 ### Synchronization of Categories
 

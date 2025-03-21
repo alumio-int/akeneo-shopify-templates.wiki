@@ -19,7 +19,7 @@ This Incoming will not create any task but will update the storage of the parent
 
 <img width="445" alt="Screenshot 2025-02-07 at 15 41 53" src="https://github.com/user-attachments/assets/656649b8-bd55-4fd5-9959-073882eec9a6" />
 
-### Akeneo - Prepare Convert - Localizations filter for Shopify
+### Akeneo - Prepare Convert - Localizations filter  
   * We use this transformer to only allow any localization with channel code in **"eCommerce"**, if it has channel code.
   * If you need other channel code please add the value in the Node Filter.
 

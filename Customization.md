@@ -11,4 +11,4 @@ This section explains how to customize the Akeneo-Spryker Template.
 
 * Save the transformer.
 
-<img width="1067" alt="Screenshot 2025-02-07 at 15 10 00" src="https://github.com/user-attachments/assets/4017071c-370c-40c5-bb50-b2e12d64f044" />
+![image](https://github.com/user-attachments/assets/e3a6fa06-20ef-41d2-aa3a-9a0b2c01d9cf)

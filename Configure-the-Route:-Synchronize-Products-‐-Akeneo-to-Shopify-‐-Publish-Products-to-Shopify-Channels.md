@@ -2,7 +2,8 @@
 
 In the Route "Synchronize Products - Akeneo to Shopify - Publish Products to Shopify Channels".
 
-This Route depends on the "published" and "channels" value inside this transformer https://github.com/alumio-int/akeneo-shopify-templates/wiki/Shopify-%E2%80%90-Base-information-setup.
+This Route depends on the "published" and "channels" value inside this transformer [Shopify ‐ Base information setup
+](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Shopify-%E2%80%90-Base-information-setup).
 The default value for "published" is false.
 
 ![image](https://github.com/user-attachments/assets/15134c9c-fc49-4ef5-8931-8cbc67a33f36)

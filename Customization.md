@@ -1,5 +1,5 @@
 # Description
-This section explains how to customize the Akeneo-Spryker Template.
+This section explains how to customize the Akeneo-Shopify Template.
 
 # Customization
 

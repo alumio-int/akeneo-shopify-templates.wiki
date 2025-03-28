@@ -26,5 +26,5 @@
 * [Introduction](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Sending-Product-Data-from-Alumio-to-Shopify-%E2%80%90-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Shopify-%E2%80%90-Base-information-setup)
 * [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
-* [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Route:-Akeneo-Synchronize-Products-to-Spryker)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Shopify](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopify)
 * [Configuring the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Scheduler-&-Parallel-processing)

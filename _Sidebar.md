@@ -20,3 +20,11 @@
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Product from Akeneo](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Fetching-Simple-Product-from-Akeneo)
 * [Automatic fetching product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)
+
+### Sending Product Data from Alumio to Shopify
+
+* [Introduction](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Sending-Product-Data-from-Alumio-to-Shopify-%E2%80%90-Route-Setup)
+* [Base information setup](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Shopify-%E2%80%90-Base-information-setup)
+* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
+* [Configuring the Route: Akeneo Synchronize Products to Spryker](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Route:-Akeneo-Synchronize-Products-to-Spryker)
+* [Configuring the Scheduler & Parallel processing](https://github.com/alumio-int/spryker-templates/wiki/Configuring-the-Scheduler-&-Parallel-processing)

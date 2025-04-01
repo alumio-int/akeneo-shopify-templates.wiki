@@ -1,6 +1,10 @@
 ### Introduction
 
 * [General Information](https://github.com/alumio-int/akeneo-shopify-templates/wiki)
+
+### Quick Start
+
+* [Installation](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Installation)
 * [Credentials setup](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Credentials-Setup)
 * [Customization](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Customization)
 

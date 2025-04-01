@@ -28,3 +28,7 @@
 * [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
 * [Configuring the Route: Synchronize Products ‐ Akeneo to Shopify](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopify)
 * [Configure the Route: Synchronize Products ‐ Akeneo to Shopify ‐ Publish Products to Shopify Channels](https://github.com/alumio-int/akeneo-shopify-templates/wiki/Configure-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopify-%E2%80%90-Publish-Products-to-Shopify-Channels)
+
+### The Template Export
+
+* [The Template export](https://github.com/alumio-int/spryker-templates/wiki/The-Template-Export)

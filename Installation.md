@@ -21,11 +21,11 @@ To begin using the integration, you need to install the required template in Alu
 
 * Navigate to **System → Import / Export**.
 
-![image](https://github.com/user-attachments/assets/7e52c367-b8ca-483b-9de0-ebd48b9fc24c)
+![image](https://github.com/user-attachments/assets/7483ed55-72ee-4985-bbe4-12bc0a1ab79f)
 
 * Upload the downloaded template.
 
-![image](https://github.com/user-attachments/assets/d4b3d006-dc64-44c9-836d-32cf57256eda)
+![image](https://github.com/user-attachments/assets/7e52c367-b8ca-483b-9de0-ebd48b9fc24c)
 
 * You’ll see a list of the configurations ready to import. Select All and click the “Import configuration” button.
 

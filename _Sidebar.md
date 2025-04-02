@@ -35,4 +35,4 @@
 
 ### The Template Export
 
-* [The Template export](https://github.com/alumio-int/spryker-templates/wiki/The-Template-Export)
+* [The Template export](https://github.com/alumio-int/akeneo-shopify-templates/wiki/The-Template-Export)

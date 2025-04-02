@@ -13,7 +13,7 @@ This section explains how to customize the Akeneo-Shopify Template.
 
 ![image](https://github.com/user-attachments/assets/e3a6fa06-20ef-41d2-aa3a-9a0b2c01d9cf)
 
-### Customizing Akeneo Synchronize Products to Shopify - Set Base Information**
+### Customizing Akeneo Synchronize Products to Shopify - Set Base Information
 
 * Navigate to **Transformer → Shopify - Set - Base Information.**
 

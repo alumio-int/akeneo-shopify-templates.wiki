@@ -8,11 +8,11 @@ The Template focuses on using Akeneo and Shopify as target applications with Alu
 
 **Data mapping** includes the following structure:
 
-<img width="776" alt="Screenshot 2025-04-03 at 11 25 36" src="https://github.com/user-attachments/assets/9520649a-9492-439b-abd1-fe2f3bfe3227" />
+<img width="777" alt="Screenshot 2025-04-04 at 12 46 24" src="https://github.com/user-attachments/assets/e9e5c8ef-e1a2-419e-a017-807d82ee8db7" />
 
 **Out of scope:**
 
-**Akeneo:** Data mapping of Family, Family Variant, Family Variant (axes), Locales, Product Images, and Pricelists. The Shopify data model doesn’t include the functionalities described above to which data could be mapped.
+**Akeneo:** Data mapping of Family, Family Variant, Locales, Product Images, and Pricelists. The Shopify data model doesn’t include the functionalities described above to which data could be mapped.
 
 **Shopify**: Product Images and Pricelists are excluded from the scope. Attributes don’t exist in Shopify so the data becomes metafield without definition mapping.
 

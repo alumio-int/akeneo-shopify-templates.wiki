@@ -15,6 +15,10 @@ To begin using the integration, you need to install the required template in Alu
 
 * Extract it to your local directory.
 
+* You'll get project structure as below 
+
+![image](https://github.com/user-attachments/assets/ee6bcaa0-8301-4055-ba7f-e50bbbf7ab4c)
+
 **Step 2: Import the Template into Alumio.**
 
 * Log in to your **Alumio Dashboard**.
@@ -23,13 +27,23 @@ To begin using the integration, you need to install the required template in Alu
 
 ![image](https://github.com/user-attachments/assets/7483ed55-72ee-4985-bbe4-12bc0a1ab79f)
 
+* Go to each directory
+
+* Make sure to import the entity.ndjson file first.
+
 * Upload the downloaded template.
 
-![image](https://github.com/user-attachments/assets/7e52c367-b8ca-483b-9de0-ebd48b9fc24c)
+![image](https://github.com/user-attachments/assets/a47f26e0-88b6-442c-82ac-15b54f9be36d)
 
 * You’ll see a list of the configurations ready to import. Select All and click the “Import configuration” button.
 
-![image](https://github.com/user-attachments/assets/e73d5dd6-743c-4b2b-a338-5ca176ef3431)
+![image](https://github.com/user-attachments/assets/acdde544-988f-4600-993f-1e396006bbd9)
+
+* Do the same for file **flow.ndjson**
+
+![image](https://github.com/user-attachments/assets/666aa49a-8deb-45cb-b480-2aceff7a9716)
+
+![image](https://github.com/user-attachments/assets/0f2b431a-f3ff-41cf-a3dd-db5bde405af1)
 
 * Verify that all **Incoming, Routes, Outgoing, Transformers, and Schedulers** are correctly imported.
 
